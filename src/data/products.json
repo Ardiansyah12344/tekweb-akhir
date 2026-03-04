@@ -1,0 +1,72 @@
+[
+    {
+      "id": 1,
+      "name": "iPhone 14 Pro",
+      "category": "smartphone",
+      "price": 14985000,
+      "image": "https://thanhmobile.com/images/products/2024/02/28/iphone-14-pro-118568-317-837.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S22",
+      "category": "smartphone",
+      "price": 13485000,
+      "image": "https://www.technocults.com/wp-content/uploads/2023/06/Galaxy-S23-Ultra.jpg"
+    },
+    {
+      "id": 3,
+      "name": "MacBook Pro 16-inch",
+      "category": "laptop",
+      "price": 37485000,
+      "image": "https://thanhmobile.com/images/products/2022/12/20/macbookpro16-silver-325.png"
+    },
+    {
+      "id": 4,
+      "name": "Dell XPS 15",
+      "category": "laptop",
+      "price": 32985000,
+      "image": "https://th.bing.com/th/id/OIP.J0MybJI0tFOKVgQNw9DOfwHaEj?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": 5,
+      "name": "Canon EOS R5",
+      "category": "camera",
+      "price": 58485000,
+      "image": "https://th.bing.com/th/id/OIP.M-02L2Iay9ea364P1t4OUAHaE8?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": 6,
+      "name": "Sony Alpha A7 III",
+      "category": "camera",
+      "price": 29985000,
+      "image": "https://th.bing.com/th/id/OIP.yXDYaZVDg518hap3tJe6twHaFa?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": 7,
+      "name": "Google Pixel 7",
+      "category": "smartphone",
+      "price": 8985000,
+      "image": "https://media.karousell.com/media/photos/products/2023/1/29/google_pixel_7_pro_1674983162_237afdfd_progressive.jpg"
+    },
+    {
+      "id": 8,
+      "name": "HP Spectre x360",
+      "category": "laptop",
+      "price": 23985000,
+      "image": "https://th.bing.com/th/id/OIP.cJYSG9vvb9z1mFCDlL_vngHaFj?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": 9,
+      "name": "Nikon Z6 II",
+      "category": "camera",
+      "price": 29985000,
+      "image": "https://cdn-7.nikon-cdn.com/Images/CPCAssets/pdp/z6ii/img/hero-product.png"
+    },
+    {
+      "id": 10,
+      "name": "OnePlus 11",
+      "category": "smartphone",
+      "price": 11985000,
+      "image": "https://th.bing.com/th/id/OIP.K4iLdm-OhnhL0RAO-25hTwHaHa?rs=1&pid=ImgDetMain"
+    }
+]
